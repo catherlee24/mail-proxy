@@ -1,0 +1,22 @@
+name = "mail-proxy"
+main = "src/index.ts"
+compatibility_date = "2024-11-27"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+# Optional: create and bind with:
+# wrangler kv namespace create MAIL_DEDUPE
+# [[kv_namespaces]]
+# binding = "MAIL_DEDUPE"
+# id = "<namespace-id>"
+
+# Cloudflare KV namespace: config
+[[kv_namespaces]]
+binding = "CONFIG"
+id = "564c556d13c14d43831b9631526fee75"
+
+[[d1_databases]]
+binding = "MAIL_DB"
+database_name = "tg-mail-code"
+database_id = "5ee5ef38-1b12-4c31-8c68-c5bbb541fe57"
+migrations_dir = "migrations"
