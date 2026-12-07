@@ -13,10 +13,10 @@ workers_dev = true
 # Cloudflare KV namespace: config
 [[kv_namespaces]]
 binding = "CONFIG"
-id = "564c556d13c14d43831b9631526fee75"
+id = "453dfc6bf0a14383b029eaa201786e76"
 
 [[d1_databases]]
 binding = "MAIL_DB"
-database_name = "tg-mail-code"
-database_id = "5ee5ef38-1b12-4c31-8c68-c5bbb541fe57"
+database_name = "mail-body"
+database_id = "cd417c8d-4b39-474a-9114-46e1907a14b0"
 migrations_dir = "migrations"
